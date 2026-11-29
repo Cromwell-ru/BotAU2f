@@ -1,0 +1,13 @@
+{
+  "name": "shadow-auth",
+  "version": "1.0.0",
+  "main": "bot-server.js",
+  "scripts": {
+    "start": "node bot-server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
